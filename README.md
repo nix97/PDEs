@@ -45,6 +45,7 @@ https://github.com/nix97/PDEs/releases/download/PDE2/Wave.Equation.zip<br><br>
 This app build in PyCharm 2022 CE. <br>
 Use lib:<br>
 1. pymep as math parser to input math equation at runtime.<br>
-2. plotly as 3D(Surface) graph to display on browser.
+2. plotly as 3D(Surface) graph to display on browser.<br>
 
-
+## 4. Solution of a System of PDEs in 1D with Finite Difference method
+on progress..
