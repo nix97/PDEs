@@ -54,4 +54,4 @@ For example, Reaction-Diffusion System as a System of PDEs(Partial Differential
 Equations) with two equations, as shown below:<br>
 ## $\frac{\partial u}{\partial t}=0.024 \frac{\partial^2 u_1}{\partial x^2}-F(u_1-u_2)$ <br><br> $\frac{\partial u}{\partial t}=0.170\frac{\partial^2 u_2}{\partial x^2}+F(u_1-u_2)$ <br>
 with known IC & BC <br>
-For completly on file pdf on folder SystemPDEsReactionDiffusion.
+For completely on the file pdf on folder SystemPDEsReactionDiffusion.
