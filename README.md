@@ -48,4 +48,11 @@ Use lib:<br>
 2. plotly as 3D(Surface) graph to display on browser.<br>
 
 ## 4. Solution of a System of PDEs in 1D with Finite Difference method
+To approximate the solution of the PDEs System using the Finite Difference
+method, calculate the values of u (as unknown function) on the position x and at the time t on a given interval.<br>
+For example, Reaction-Diffusion System as a System of PDEs(Partial Differential
+Equations) with two equations, as shown below:<br>
+## $\frac{\partial u}{\partial t}=
+0.024 \frac{\partial^2 u_1}{\partial x^2}
+-F(u_1-u_2)$ ##
 on progress..
