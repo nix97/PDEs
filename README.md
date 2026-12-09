@@ -10,7 +10,7 @@
 ![GitHub release downloads](https://img.shields.io/github/downloads/nix97/PDEs/latest/total)
 
 ## 1. PDEs Solver(Partial Differential Equations Solver)
-### The coverage of these problems is:
+### The coverage of these problems are:
 - **Wave equation using Finite-Difference method.**
     ## $\frac{\partial^2 U(x,t)}{\partial t^2}=c^2\frac{\partial^2 U(x,t)}{\partial x^2}$ ##
 
@@ -52,7 +52,7 @@ To approximate the solution of the PDEs System using the Finite Difference
 method, calculate the values of u (as unknown function) on the position x and at the time t on a given interval.<br>
 For example, Reaction-Diffusion System as a System of PDEs(Partial Differential
 Equations) with two equations, as shown below:<br>
-## $\frac{\partial u}{\partial t}=
-0.024 \frac{\partial^2 u_1}{\partial x^2}
--F(u_1-u_2)$ ##
-on progress..
+## $\frac{\partial u}{\partial t}=0.024 \frac{\partial^2 u_1}{\partial x^2}-F(u_1-u_2)$ ##<br>
+## $\frac{\partial u}{\partial t}=0.170\frac{\partial^2 u_2}{\partial x^2}+F(u_1-u_2)$ ##<br>
+with known IC & BC <br>
+For completly on file pdf on folder SystemPDEsReactionDiffusion.
