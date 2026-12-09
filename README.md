@@ -55,6 +55,6 @@ Equations) with two equations, as shown below:<br>
 ## $\frac{\partial u}{\partial t}=0.024 \frac{\partial^2u_1}{\partial x^2}-F(u_1-u_2)$ <br><br> $\frac{\partial u}{\partial t}=0.170\frac{\partial^2 u_2}{\partial x^2}+F(u_1-u_2)$ <br>
 with known IC & BC <br>
 For completely on the file pdf on folder SystemPDEsReactionDiffusion.<br>
-If want to download this subject only(not all on repo PDEs), at:
+If you want to download this subject only(not all on repo PDEs), at:
 https://github.com/nix97/PDEs/releases/download/PDEsSysv1.0/SystemPDEsReactionDiffusion.rar
 
