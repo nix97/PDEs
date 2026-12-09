@@ -52,6 +52,9 @@ To approximate the solution of the PDEs System using the Finite Difference
 method, calculate the values of u (as unknown function) on the position x and at the time t on a given interval.<br>
 For example, Reaction-Diffusion System as a System of PDEs(Partial Differential
 Equations) with two equations, as shown below:<br>
-## $\frac{\partial u}{\partial t}=0.024 \frac{\partial^2 u_1}{\partial x^2}-F(u_1-u_2)$ <br><br> $\frac{\partial u}{\partial t}=0.170\frac{\partial^2 u_2}{\partial x^2}+F(u_1-u_2)$ <br>
+## $\frac{\partial u}{\partial t}=0.024 \frac{\partial^2u_1}{\partial x^2}-F(u_1-u_2)$ <br><br> $\frac{\partial u}{\partial t}=0.170\frac{\partial^2 u_2}{\partial x^2}+F(u_1-u_2)$ <br>
 with known IC & BC <br>
-For completely on the file pdf on folder SystemPDEsReactionDiffusion.
+For completely on the file pdf on folder SystemPDEsReactionDiffusion.<br>
+If want to download this subject only(not all on repo PDEs), at:
+https://github.com/nix97/PDEs/releases/download/PDEsSysv1.0/SystemPDEsReactionDiffusion.rar
+
