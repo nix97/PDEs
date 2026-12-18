@@ -64,8 +64,8 @@ Determine Electric field in z-direction (Ez) and Magnetic field B (Bx on y-direc
 **Maxwell's equation:**<br>
 - $\nabla.E=0 \ \ \ \ \ where \ \nabla \ is \ Laplace \ operator, \ E \ is \ electric \ field$
 - $\nabla.B=0 \ \ \ \ \ where \ B \ is \ magnetic \ field \ (Gauss's\ law)$
-- $\nabla \times E=-\frac{\partial B}{\partial t} \ \ \ \ \ .... (1) \ \ \ where \ t \ is \ time \ (Faraday's \ law)$
-- $\nabla \times B=\mu \ \epsilon \ \frac{\partial E}{\partial t} \ \ \ \ \ ....(2) \ \ \ where\ \mu  \ is  \ magnetic \ permeability, \ \ \epsilon \ is \ electric \ permitivity  $<br>
+- $\nabla \times E=-\frac{\partial B}{\partial t} \ \ \ \ .... (1) \ \ \ where \ t \ is \ time \ (Faraday's \ law)$
+- $\nabla \times B=\mu \ \epsilon \ \frac{\partial E}{\partial t} \ \ \ \ ....(2) \ \ \ where\ \mu  \ is  \ magnetic \ permeability, \ \ \epsilon \ is \ electric \ permitivity  $<br>
   
 For completely on the file pdf on folder ElectromagneticWave.<br>
 If you want to download this subject only(not all on repo PDEs), at:
