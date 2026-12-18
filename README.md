@@ -56,5 +56,20 @@ Equations) with two equations, as shown below:<br>
 with known IC & BC <br>
 For completely on the file pdf on folder SystemPDEsReactionDiffusion.<br>
 If you want to download this subject only(not all on repo PDEs), at:
-https://github.com/nix97/PDEs/releases/download/PDEsSysv1.0/SystemPDEsReactionDiffusion.rar
+https://github.com/nix97/PDEs/releases/download/PDEsSysv1.0/SystemPDEsReactionDiffusion.rar<br>
+
+## 5. Simulation of Electromagnetic Waves in Two Spatial Dimensions Using the FDTD Method
+To solve Maxwell's equation using the Finite Difference method.
+Determine Electric field in z-direction (Ez) and Magnetic field B (Bx on y-direction, By on x-direction)on the plane(x,y) at final time t.<br>
+**Maxwell's equation:**<br>
+- $\nabla.E=0 \ \ \ \ \ where \ \nabla \ is \ laplace \ operator, \ E \ is \ electric \ field$
+- $\nabla.B=0 \ \ \ \ \ where \ B \ is \ magnetic \ field \ (Gauss's\ law)$
+- $\nabla \times E=-\frac{\partial B}{\partial t} \ \ \ \ \ .... (1) \ \ \ where \ t \ is \ time \ (Faraday's \ law)$
+- $\nabla \times B=\mu \ \epsilon \ \frac{\partial E}{\partial t} \ \ \ \ \ ....(2) \ \ \ where\ \mu  \ is  \ magnetic \ permeability, \ \ \epsilon \ is \ electric \ permitivity  $<br>
+  
+For completely on the file pdf on folder ElectromagneticWave.<br>
+If you want to download this subject only(not all on repo PDEs), at:
+https://github.com/nix97/PDEs/releases/download/ElectromagneticWaveV1.0/ElectromagneticWave.rar
+
+
 
