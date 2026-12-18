@@ -60,7 +60,7 @@ https://github.com/nix97/PDEs/releases/download/PDEsSysv1.0/SystemPDEsReactionDi
 
 ## 5. Simulation of Electromagnetic Waves in Two Spatial Dimensions Using the FDTD Method
 To solve Maxwell's equation using the Finite Difference method.
-Determine Electric field in z-direction (Ez) and Magnetic field B (Bx on y-direction, By on x-direction)on the plane(x,y) at final time t.<br>
+Variables to determine are Electric field in z-direction (Ez) and Magnetic field B (Bx on y-direction, By on x-direction) on the plane(x,y) at the final time t.<br>
 **Maxwell's equation:**<br>
 - $\nabla.E=0 \ \ \ \ \ where \ \nabla \ is \ Laplace \ operator, \ E \ is \ electric \ field$
 - $\nabla.B=0 \ \ \ \ \ where \ B \ is \ magnetic \ field \ (Gauss's\ law)$
