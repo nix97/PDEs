@@ -62,7 +62,7 @@ https://github.com/nix97/PDEs/releases/download/PDEsSysv1.0/SystemPDEsReactionDi
 To solve Maxwell's equation using the Finite Difference method.
 Determine Electric field in z-direction (Ez) and Magnetic field B (Bx on y-direction, By on x-direction)on the plane(x,y) at final time t.<br>
 **Maxwell's equation:**<br>
-- $\nabla.E=0 \ \ \ \ \ where \ \nabla \ is \ laplace \ operator, \ E \ is \ electric \ field$
+- $\nabla.E=0 \ \ \ \ \ where \ \nabla \ is \ Laplace \ operator, \ E \ is \ electric \ field$
 - $\nabla.B=0 \ \ \ \ \ where \ B \ is \ magnetic \ field \ (Gauss's\ law)$
 - $\nabla \times E=-\frac{\partial B}{\partial t} \ \ \ \ \ .... (1) \ \ \ where \ t \ is \ time \ (Faraday's \ law)$
 - $\nabla \times B=\mu \ \epsilon \ \frac{\partial E}{\partial t} \ \ \ \ \ ....(2) \ \ \ where\ \mu  \ is  \ magnetic \ permeability, \ \ \epsilon \ is \ electric \ permitivity  $<br>
